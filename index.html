@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal Portfolio Website of Majed" />
+  <title>Majed | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <h1 class="logo">Majed</h1>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="menu-btn" aria-label="Toggle Menu">☰</button>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h2>Hi, I’m Majed 👋</h2>
+      <p>Frontend Developer passionate about building clean and interactive web experiences.</p>
+      <button id="learnMoreBtn">Learn More</button>
+    </div>
+  </section>
+
+  <section id="about" class="about section">
+    <h2>About Me</h2>
+    <p>
+      I’m a developer who loves crafting beautiful, functional, and accessible websites.
+      I enjoy working with modern web technologies and bringing creative ideas to life.
+    </p>
+  </section>
+
+  <section id="projects" class="projects section">
+    <h2>Projects</h2>
+    <div class="project-grid">
+      <article class="project-card">
+        <img src="https://via.placeholder.com/400x250" alt="Portfolio Project 1" />
+        <h3>Portfolio Website</h3>
+        <p>A clean and responsive personal portfolio built with HTML, CSS, and JavaScript.</p>
+      </article>
+      <article class="project-card">
+        <img src="https://via.placeholder.com/400x250" alt="Weather App Project" />
+        <h3>Weather App</h3>
+        <p>Real-time weather updates using OpenWeather API with responsive UI.</p>
+      </article>
+      <article class="project-card">
+        <img src="https://via.placeholder.com/400x250" alt="E-commerce UI" />
+        <h3>E-commerce UI</h3>
+        <p>Modern product grid with animations and smooth hover interactions.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="contact" class="contact section">
+    <h2>Contact Me</h2>
+    <form id="contactForm" aria-label="Contact form">
+      <input type="text" id="name" placeholder="Your Name" aria-label="Name" required />
+      <input type="email" id="email" placeholder="Your Email" aria-label="Email" required />
+      <textarea id="message" placeholder="Your Message" aria-label="Message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+    <p class="status"></p>
+  </section>
+
+  <footer>
+    <p>© 2025 Majed. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
